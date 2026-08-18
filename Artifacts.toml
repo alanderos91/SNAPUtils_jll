@@ -1,0 +1,34 @@
+[[SNAPUtils]]
+arch = "aarch64"
+git-tree-sha1 = "0dceaac3b0a69b83c9894b267a4dc40f47253772"
+os = "macos"
+
+    [[SNAPUtils.download]]
+    sha256 = "8dd52296e01934f95d4542aaaecfc466397e211ae0c6b0bbbdf594177ca3e8b3"
+    url = "https://github.com/alanderos91/SNAPUtils_jll/releases/download/SNAPUtils-v0.1.0+0/SNAPUtils.v0.1.0.aarch64-apple-darwin.tar.gz"
+[[SNAPUtils]]
+arch = "aarch64"
+git-tree-sha1 = "d9de1943cc2c3356903320282afac83cb873d270"
+libc = "glibc"
+os = "linux"
+
+    [[SNAPUtils.download]]
+    sha256 = "15086138a30a38123b177e383026d781b780c3c5f495f219abec32baa9a9cc53"
+    url = "https://github.com/alanderos91/SNAPUtils_jll/releases/download/SNAPUtils-v0.1.0+0/SNAPUtils.v0.1.0.aarch64-linux-gnu.tar.gz"
+[[SNAPUtils]]
+arch = "x86_64"
+git-tree-sha1 = "75b50ba3a2b1525baa2ac2cc552899ce74997fb6"
+os = "macos"
+
+    [[SNAPUtils.download]]
+    sha256 = "fa313b34729c303c8355bec7bb0ed9656261131e72bdfd681ccd98c51c471bac"
+    url = "https://github.com/alanderos91/SNAPUtils_jll/releases/download/SNAPUtils-v0.1.0+0/SNAPUtils.v0.1.0.x86_64-apple-darwin.tar.gz"
+[[SNAPUtils]]
+arch = "x86_64"
+git-tree-sha1 = "fb79061b4776a51cf466ee9d5c7abb038e75b96c"
+libc = "glibc"
+os = "linux"
+
+    [[SNAPUtils.download]]
+    sha256 = "f50bf841354100af8904dc3da13ea1c107074bac805a8a490b64dd12aedc0039"
+    url = "https://github.com/alanderos91/SNAPUtils_jll/releases/download/SNAPUtils-v0.1.0+0/SNAPUtils.v0.1.0.x86_64-linux-gnu.tar.gz"
